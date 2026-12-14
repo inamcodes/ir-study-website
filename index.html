@@ -7,6 +7,7 @@
   <title>IR Study Room — Exam preparation</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="reading.css">
+  <link rel="stylesheet" href="site-theme.css">
 </head>
 <body>
   <div class="app-shell">
@@ -32,7 +33,7 @@
       <header class="topbar">
         <div class="mobile-brand"><span class="brand-mark">IR</span><strong>Study Room</strong></div>
         <div class="breadcrumb">YOUR COURSE <span>/</span> <strong id="crumb-title">OVERVIEW</strong></div>
-        <div class="top-actions"><span class="today-label" id="today-label"></span><button class="icon-button" id="reset-progress" title="Reset saved progress" aria-label="Reset saved progress">↻</button></div>
+        <div class="top-actions"><span class="today-label" id="today-label"></span><div class="global-reading-controls"><label class="global-theme-control"><span class="theme-label">Theme</span><select data-reading-theme aria-label="Site color theme"><option value="light">Light</option><option value="sepia">Sepia</option><option value="dark">Dark</option></select></label><div class="text-size-control global-text-size" aria-label="Text size"><button data-text-size="down" aria-label="Decrease text size" title="Decrease text size">A−</button><button data-text-size="up" aria-label="Increase text size" title="Increase text size">A+</button></div></div><button class="icon-button" id="reset-progress" title="Reset saved progress" aria-label="Reset saved progress">↻</button></div>
       </header>
       <section id="view-root" class="view-root" aria-live="polite"></section>
       <footer class="footer">A focused companion for SOC-103 · Course materials are the source of truth</footer>

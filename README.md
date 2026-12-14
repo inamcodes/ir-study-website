@@ -12,6 +12,7 @@ Open `index.html` in a modern browser. No server or installation is required.
 - Search and filter topics by review status.
 - Practice active-recall flashcards and multiple-choice questions.
 - Track reviewed topics and study-plan checkboxes in browser local storage.
+- Change the site-wide light, sepia, or dark theme and adjust text size; reading preferences persist in this browser.
 
 ## Source material
 
