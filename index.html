@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <title>IR Study Room — Exam preparation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="IR Study Room home">
+        <span class="brand-mark">IR</span><span><strong>Study Room</strong><small>INTERNATIONAL RELATIONS</small></span>
+      </a>
+      <div class="side-label">STUDY SPACE</div>
+      <nav class="nav-list">
+        <button class="nav-item active" data-view="home"><span class="nav-icon">⌂</span> Overview</button>
+        <button class="nav-item" data-view="topics"><span class="nav-icon">▤</span> Topic library</button>
+        <button class="nav-item" data-view="flashcards"><span class="nav-icon">▧</span> Flashcards</button>
+        <button class="nav-item" data-view="quiz"><span class="nav-icon">✳</span> Practice quiz</button>
+        <button class="nav-item" data-view="plan"><span class="nav-icon">◷</span> Study plan</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="source-note"><span class="source-dot"></span><div><strong>Built from your materials</strong><small>Course outline + 8 topic files</small></div></div>
+        <p>Use the original PDFs and slides as your final reference.</p>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">IR</span><strong>Study Room</strong></div>
+        <div class="breadcrumb">YOUR COURSE <span>/</span> <strong id="crumb-title">OVERVIEW</strong></div>
+        <div class="top-actions"><span class="today-label" id="today-label"></span><button class="icon-button" id="reset-progress" title="Reset saved progress" aria-label="Reset saved progress">↻</button></div>
+      </header>
+      <section id="view-root" class="view-root" aria-live="polite"></section>
+      <footer class="footer">A focused companion for SOC-103 · Course materials are the source of truth</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
