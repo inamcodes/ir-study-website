@@ -9,7 +9,7 @@
   let readingTextSize = [18,20,22].includes(savedReading.textSize) ? savedReading.textSize : 18;
   const saveReadingPreferences = () => localStorage.setItem('ir-reading-preferences', JSON.stringify({theme:readingTheme,textSize:readingTextSize}));
   const topics = window.STUDY_CONTENT.topics;
-  const sourceFiles = {'balance-of-power':'../Balance of Power.pdf','diplomacy':'../Diplomacy.pdf','environment':'../Environment .pdf','foreign-policy':'../Foreign Policy.pdf','nationalism':'../Nationalism .pdf','strategic-culture':'../Strategic Culture and Nuclear Politics of South Asia.pdf','gender-feminism':'../Women and Gender.pdf'};
+  const sourceFiles = {'balance-of-power':'../Balance of Power.pdf','diplomacy':'../Diplomacy.pdf','environment':'../Environment .pdf','foreign-policy':'../Foreign Policy.pdf','nationalism':'../Nationalism .pdf','strategic-culture':'../Strategic Culture and Nuclear Politics of South Asia.pdf','gender-feminism':'../Women and Gender.pdf','international-organizations':'../IO and ROs.pdf'};
   const allCards = topics.flatMap(topic => topic.flashcards.map(card => ({...card, topicId:topic.id, topicTitle:topic.title})));
   const questions = topics.flatMap(topic => topic.questions.map(q => ({...q, topicTitle:topic.title})));
   const escapeHtml = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
